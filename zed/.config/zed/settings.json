@@ -1,0 +1,90 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "git": {
+    "date_format": "%d/%h/%y %I:%M %p",
+    "inline_blame": {
+      "date_style": "absolute"
+    },
+    "stash_picker": {
+      "date_style": "absolute"
+    },
+    "branch_picker": {
+      "date_style": "absolute"
+    },
+    "blame": {
+      "date_style": "absolute"
+    }
+  },
+  "proxy": "",
+  "collaboration_panel": {
+    "button": false
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_status_icon": false,
+    "show": "always"
+  },
+  "prettier": {
+    "allowed": true
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true
+  },
+  "colorize_brackets": true,
+  "code_lens": "off",
+  "vim": {
+    "toggle_relative_line_numbers": false
+  },
+  "relative_line_numbers": "disabled",
+  "status_bar": {
+    "line_endings_button": false,
+    "active_language_button": true,
+    "show_active_file": true
+  },
+  "diff_view_style": "unified",
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 500
+    }
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "git_panel": {
+    "date_style": "absolute",
+    "dock": "left"
+  },
+  "vim_mode": true,
+  "agent": {
+    "button": true,
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "project_panel": {
+    "button": true,
+    "dock": "left"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Ayu Light",
+    "dark": "Ayu Dark"
+  },
+}
