@@ -1,0 +1,18 @@
+zed/.config/zed/keymap.json
+  h_187593d659e4d7 1-31,49-50
+  h_187593d659e4d7 32-48
+zed/.config/zed/settings.json
+  h_187593d659e4d7 1-9,54-66,68-71,73-79,81-90
+  h_187593d659e4d7 10-53,67,72,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3138f020b013c974a06e140f283ee1e54f9f28eb",
+  "prompts": {},
+  "humans": {
+    "h_187593d659e4d7": {
+      "author": "hussain-chachuliya <hussain.patience@gmail.com>"
+    }
+  }
+}
