@@ -103,7 +103,7 @@ timeout = 180
 [idle.behavior.lock-and-suspend]
 action = "lock_and_suspend"
 enabled = true
-timeout = 300
+timeout = 1800
 
 [idle.behavior.screen-off]
 action = "screen_off"
