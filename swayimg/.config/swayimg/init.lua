@@ -63,69 +63,42 @@ swayimg.viewer.on_key("e", function()
 	)
 end)
 
-local function find_index(list, target_path)
-	if not list then
-		return nil
-	end
-	for i, entry in ipairs(list) do
-		local p = type(entry) == "table" and entry.path or entry
-		if p == target_path then
-			return i
-		end
-	end
-	return nil
+local function run(cmd)
+	local ok = os.execute(cmd)
+	return ok == true or ok == 0
 end
 
 local function trash_file(path)
-	local cmd = string.format("gio trash %s", path)
-	local ok = os.execute(cmd)
-	if ok == true or ok == 0 then
+	local quoted = shell_quote(path)
+
+	-- Prefer gio, fall back to trash-cli which also supports more mounts
+	-- (e.g. tmpfs) and systems without gio.
+	if run("gio trash " .. quoted) or run("trash-put " .. quoted) then
+		-- Removing the entry makes swayimg automatically advance to the
+		-- nearest image (next, or previous when deleting the last one).
 		swayimg.imagelist.remove(path)
 		return true
 	end
+
 	return false
 end
 
-swayimg.viewer.on_key("Delete", function()
-	local img = swayimg.viewer.get_image()
+local function delete_image(img)
 	if not img then
 		return
 	end
 
-	local path = img.path
-	local list = swayimg.imagelist.get()
-	local count = list and #list or 0
-	local idx = find_index(list, path)
-
-	if count > 1 then
-		if idx and idx < count then
-			swayimg.viewer.open("next")
-		else
-			swayimg.viewer.open("first")
-		end
+	if trash_file(img.path) then
+		swayimg.text.status = "Moved to trash: " .. img.path
+	else
+		swayimg.text.status = "Failed to move to trash: " .. img.path
 	end
+end
 
-	trash_file(path)
+swayimg.viewer.on_key("Delete", function()
+	delete_image(swayimg.viewer.get_image())
 end)
 
 swayimg.gallery.on_key("Delete", function()
-	local img = swayimg.gallery.get_image()
-	if not img then
-		return
-	end
-
-	local path = img.path
-	local list = swayimg.imagelist.get()
-	local count = list and #list or 0
-	local idx = find_index(list, path)
-
-	if count > 1 then
-		if idx and idx < count then
-			swayimg.gallery.select("right")
-		else
-			swayimg.gallery.select("first")
-		end
-	end
-
-	trash_file(path)
+	delete_image(swayimg.gallery.get_image())
 end)
