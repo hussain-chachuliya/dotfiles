@@ -1,0 +1,18 @@
+# Scroll left/up to view previous tag
+# [axisbind.default]
+# "NONE+LEFT" = "viewtoleft"
+# "NONE+UP" = "viewtoleft"
+
+# Scroll right/down to view next tag
+# [axisbind.default]
+# "NONE+RIGHT" = "viewtoright"
+# "NONE+DOWN" = "viewtoright"
+
+# 3-Finger Swipes: Switch to previous and next tags
+[gesturebind.default]
+"none+left+3" = "focusdir,right"
+"none+right+3" = "focusdir,left"
+
+# 3-Finger Up/Down: Toggle Overview mode
+"none+up+3" = "viewtoright"
+"none+down+3" = "viewtoleft"

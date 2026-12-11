@@ -1,0 +1,25 @@
+# Mango settings - all real configuration lives here.
+# https://mangowm.github.io/docs/wm/configuration/toml
+#
+[global]
+auto_reload_config = 1
+
+source = [
+  "./cfg/monitors.toml",
+  "./cfg/keybinds.toml",
+  "./cfg/input.toml",
+  "./cfg/autostart.toml",
+  "./cfg/env.toml",
+  "./cfg/appearance.toml",
+  "./cfg/layout.toml",
+  "./cfg/misc.toml",
+  "./cfg/rules.toml",
+  "./cfg/switcher_title_bar.toml",
+  "./cfg/gestures.toml",
+  "./cfg/noctalia_specific.toml",
+  "./noctalia.conf",               # noctalia color theme
+]
+
+# Set inactive window border to fully transparent
+border_color = 0x00000000
+exec_once = "noctalia"
