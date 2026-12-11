@@ -1,0 +1,57 @@
+[bind.default]
+"SUPER+space" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle launcher"
+"SUPER+Comma" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle launcher /emo"
+"SUPER+Period" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle launcher /calc"
+"SUPER+Slash" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle launcher /win"
+"SUPER+z" = "spawn,~/.config/mango/scripts/noctalia-msg.sh settings-toggle"
+"SUPER+SHIFT+z" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle control-center"
+"SUPER+SHIFT+l" = "spawn,~/.config/mango/scripts/noctalia-msg.sh session lock"
+"SUPER+F11" = "spawn,~/.config/mango/scripts/noctalia-msg.sh dpms-on"
+"SUPER+F12" = "spawn,~/.config/mango/scripts/noctalia-msg.sh dpms-off"
+"SUPER+v" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle clipboard"
+
+# =========================================================================
+# BAR / DOCK / TOGGLES
+# =========================================================================
+"SUPER+CTRL+b" = "spawn,~/.config/mango/scripts/noctalia-msg.sh bar-toggle"
+"SUPER+ALT+b" = "spawn,~/.config/mango/scripts/noctalia-msg.sh bar-auto-hide-set toggle"
+"SUPER+SHIFT+d" = "spawn,~/.config/mango/scripts/noctalia-msg.sh dock-reload"
+"SUPER+CTRL+d" = "spawn,~/.config/mango/scripts/noctalia-msg.sh dock-toggle"
+"SUPER+ALT+d" = "spawn,~/.config/mango/scripts/noctalia-msg.sh dock-auto-hide-set toggle"
+
+"SUPER+Shift+c" = "spawn,~/.config/mango/scripts/noctalia-msg.sh caffeine-toggle"
+"SUPER+CTRL+u" = "spawn,~/.config/mango/scripts/noctalia-msg.sh nightlight-toggle"
+"SUPER+CTRL+o" = "spawn,~/.config/mango/scripts/noctalia-msg.sh osd-toggle"
+"SUPER+SHIFT+b" = "spawn,~/.config/mango/scripts/noctalia-msg.sh bluetooth-toggle"
+"SUPER+SHIFT+p" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle session"
+"SUPER+SHIFT+f" = "spawn,~/.config/mango/scripts/noctalia-msg.sh wifi-toggle"
+"SUPER+CTRL+x" = "spawn,~/.config/mango/scripts/noctalia-msg.sh network-toggle"
+"SUPER+a" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle control-center notifications"
+"SUPER+CTRL+n" = "spawn,~/.config/mango/scripts/noctalia-msg.sh notification-dnd-toggle"
+"SUPER+SHIFT+n" = "spawn,~/.config/mango/scripts/noctalia-msg.sh notification-clear-active"
+
+# =========================================================================
+# AUDIO & BRIGHTNESS
+# =========================================================================
+# Media controls
+"XF86AudioRaiseVolume" = "spawn,noctalia msg volume-up"
+"XF86AudioLowerVolume" = "spawn,noctalia msg volume-down"
+"XF86AudioMute" = "spawn,noctalia msg volume-mute"
+"XF86AudioMicMute" = "spawn,noctalia msg mic-mute"
+"XF86AudioNext" = "spawn,noctalia msg media next"
+"XF86AudioPrev" = "spawn,noctalia msg media previous"
+"XF86AudioPlay" = "spawn,noctalia msg media toggle"
+
+# Brightness controls
+"XF86MonBrightnessUp" = "spawn,noctalia msg brightness-up"
+"XF86MonBrightnessDown" = "spawn,noctalia msg brightness-down"
+
+# =========================================================================
+# SCREENSHOTS & UTILITIES
+# =========================================================================
+"Print" = "spawn,~/.config/mango/scripts/noctalia-msg.sh screenshot-region"
+"SUPER+Print" = "spawn,~/.config/mango/scripts/noctalia-msg.sh screenshot-fullscreen"
+"ALT+Print" = "spawn,~/.config/mango/scripts/noctalia-msg.sh screenshot-annotate"
+"SUPER+SHIFT+w" = "spawn,~/.config/mango/scripts/noctalia-msg.sh panel-toggle wallpaper"
+"SUPER+SHIFT+t" = "spawn,~/.config/mango/scripts/noctalia-msg.sh theme-mode-toggle"
+"SUPER+CTRL+w" = "spawn,~/.config/mango/scripts/noctalia-msg.sh wallpaper-random"

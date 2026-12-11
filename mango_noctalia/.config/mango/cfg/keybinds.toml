@@ -1,0 +1,111 @@
+# =========================================================================
+# WINDOW MANAGEMENT
+# =========================================================================
+[global]
+# Layout cycle used by the layout switcher (lives in a [global] table because
+# TOML tables run until the next header; it used to sit under PANELS & SYSTEM)
+circle_layout = ["fair", "scroller"]
+
+[bind.default]
+"SUPER+q" = "killclient"
+"SUPER+f" = "togglefullscreen"
+"SUPER+m" = "togglemaximizescreen"
+"SUPER+minus" = "resizewin,-50,0"
+"SUPER+equal" = "resizewin,50,0"
+
+# --- Focus ---
+"SUPER+Left" = "focusdir,left"
+"SUPER+Right" = "focusdir,right"
+"SUPER+Up" = "focusdir,up"
+"SUPER+Down" = "focusdir,down"
+
+# Switch between windows on all tags
+"SUPER+Tab" = "switcher,all_next"
+"SUPER+SHIFT+Tab" = "switcher,all_prev"
+# Or, to restrict switching to the current tag only:
+# "SUPER+Tab" = "switcher,next"
+
+# --- Move focus ---
+"SUPER+SHIFT+Left" = "exchange_client,left"
+"SUPER+SHIFT+Right" = "exchange_client,right"
+"SUPER+SHIFT+Up" = "exchange_client,up"
+"SUPER+SHIFT+Down" = "exchange_client,down"
+
+# =========================================================================
+# MONITORS
+# =========================================================================
+# Switch between monitors
+"SUPER+ALT+Left" = "focusmon,left"
+"SUPER+ALT+Right" = "focusmon,right"
+# Move window to another monitor
+"SUPER+CTRL+Left" = "tagmon,left"
+"SUPER+CTRL+Right" = "tagmon,right"
+
+# =========================================================================
+# WORKSPACES
+# =========================================================================
+"SUPER+1" = "view,1,0"
+"SUPER+2" = "view,2,0"
+"SUPER+3" = "view,3,0"
+"SUPER+4" = "view,4,0"
+"SUPER+5" = "view,5,0"
+"SUPER+6" = "view,6,0"
+"SUPER+7" = "view,7,0"
+"SUPER+8" = "view,8,0"
+"SUPER+9" = "view,9,0"
+
+"SUPER+SHIFT+1" = "tag,1,0"
+"SUPER+SHIFT+2" = "tag,2,0"
+"SUPER+SHIFT+3" = "tag,3,0"
+"SUPER+SHIFT+4" = "tag,4,0"
+"SUPER+SHIFT+5" = "tag,5,0"
+"SUPER+SHIFT+6" = "tag,6,0"
+"SUPER+SHIFT+7" = "tag,7,0"
+"SUPER+SHIFT+8" = "tag,8,0"
+"SUPER+SHIFT+9" = "tag,9,0"
+
+"SUPER+s" = "toggle_scratchpad"
+# "SUPER+Page_Down" = "workspace,down"
+# "SUPER+Page_Up" = "workspace,up"
+# "SUPER+i" = "workspace,up"
+# "SUPER+CTRL+Page_Down" = "movetoworkspace,down"
+# "SUPER+CTRL+Page_Up" = "movetoworkspace,up"
+# "SUPER+SHIFT+Page_Down" = "workspace_down"
+# "SUPER+SHIFT+Page_Up" = "workspace_up"
+# "SUPER+SHIFT+i" = "workspace_up"
+
+# =========================================================================
+# OVERVIEW & LAUNCHERS
+# =========================================================================
+"ALT+Tab" = "togglejump"
+"SUPER+Return" = "spawn,kitty"
+"SUPER+e" = "spawn,kitty yazi"
+"SUPER+b" = "spawn,brave-origin"
+"SUPER+o" = "spawn,obsidian"
+"SUPER+t" = "spawn,kitty nvim"
+"SUPER+l" = "spawn,localsend"
+"CTRL+ALT+Delete" = "spawn,kitty btop"
+
+# =========================================================================
+# PANELS & SYSTEM
+# =========================================================================
+"SUPER+n" = "switch_layout"
+"SUPER+SHIFT+e" = "quit"
+"SUPER+SHIFT+F11" = 'spawn_shell,swaymsg output \* power on'
+"SUPER+SHIFT+F12" = 'spawn_shell,swaymsg output \* power off'
+"SUPER+p" = "spawn,~/.config/mango/scripts/pick-color.sh"
+
+# =========================================================================
+# CLIPBOARD & TRANSLITERATION
+# =========================================================================
+"SUPER+u" = "spawn,~/.local/bin/urdu-translit --clip"
+"SUPER+SHIFT+u" = "spawn,~/.local/bin/urdu-translit --clip --word --pick 2"
+
+# =========================================================================
+# MOUSE BUTTON BINDINGS
+# =========================================================================
+# btn_left and btn_right can't bind none mod key
+[mousebind.default]
+"SUPER+btn_left" = "moveresize,curmove"
+"btn_middle" = "togglemaximizescreen,0"
+"SUPER+btn_right" = "moveresize,curresize"
