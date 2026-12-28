@@ -6,6 +6,12 @@ mod_right_double_click = "maximize"
 [input.touchpad]
 natural_scroll = true
 
+[input.mouse]
+natural_scroll = true
+
+[input.focus]
+follows_mouse = "off"
+
 [input.cursor]
 theme = "Bibata-Modern-Ice"
 size = 20
